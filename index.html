@@ -1,0 +1,57 @@
+<!-- Minimal / Casual Music-Speed Repo Site
+     Author: MWONNA
+     Language: casual English (slangy)
+     Revision: full rewrite to fix search/hero behavior bugs.
+
+     Save this file as index.html into your GitHub repo. It's a single-file template (HTML + CSS + JS).
+--><!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MWONNA • Fastest Tracks</title>
+  <link rel="stylesheet" href="stylesite.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="logo">
+      <div style="width:44px;height:44px;border-radius:10px;background-image:url('https://img.freepik.com/premium-vector/vector-design-music-icon-style_822882-11462.jpg?semt=ais_hybrid&w=740&q=80');background-size:cover;background-position:center;border:1px solid rgba(255,255,255,0.04)"></div>
+      <div>
+        <div class="title">EPIK SPS CHART</div>
+        <div class="subtitle"></div>
+      </div>
+    </div>
+    <div class="menu-wrap">
+      <div class="dots" id="dotsBtn" title="menu">⋯</div>
+      <div class="social-menu" id="socialMenu">
+        <a class="social-item" href="" target="_blank">▶ Youtube (empty)</a>
+        <a class="social-item" href="" target="_blank">▶ TikTok (empty)</a>
+        <a class="social-item" href="" target="_blank">▶ Pinterest (empty)</a>
+        <div class="author">Author: 🈦 𝞝 𝐌𝐖𝐎𝐍𝐍𝐀 𝞝</div>
+      </div>
+    </div>
+  </div>  <!-- artist/ceiling bar -->  <div class="artist-bar-wrap">
+    <div class="search-wrap">
+      <input id="artistSearch" class="search-input" placeholder="Search artists or songs..." aria-label="Search artists or songs">
+    </div>
+    <div class="artist-bar" id="artistBar"></div>
+  </div>  <div class="hero">
+    <div class="hero-card">
+      <div class="hero-cover" id="heroCover" style="background-image:url('https://static.wikia.nocookie.net/nicodougasingers/images/b/b8/2025.01_%281_-_v1%29.jpg')"></div>
+      <div class="hero-info">
+        <h3 id="heroName">Ado</h3>
+        <p id="heroTags">jpop · utaite</p>
+        <p id="heroDesc" style="margin-top:6px;color:var(--muted);font-size:13px">tap a name up top to switch artists</p>
+      </div>
+    </div>
+  </div>  <div class="container">
+    <div class="controls">
+      <div id="countInfo" style="color:var(--muted);font-size:13px">Showing <span id="songCount">0</span> songs</div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="sort-btn" id="sortBtn">Sort: fastest</button>
+      </div>
+    </div><div class="songs" id="songsList"></div>
+  </div>  <div class="footer">ts still plain i hope the proggess keep going 😔😔</div>  <script src="test.js"></script>
+     </body>
+</html>
